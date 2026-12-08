@@ -1,7 +1,7 @@
 // Safari Fruity Chews dashboard data. Update this file with each new report.
 window.DASHBOARD_DATA = {
  "campaign": "Safari Fruity Chews",
- "lastUpdated": "25 November 2026",
+ "lastUpdated": "8 December 2026",
  "history": [
   {
    "date": "2 Oct",
@@ -68,9 +68,51 @@ window.DASHBOARD_DATA = {
     "issued": 5097,
     "redeemed": 1418
    }
+  },
+  {
+   "date": "3 Dec",
+   "checkers": {
+    "issued": 5112,
+    "redeemed": 1491
+   },
+   "pnp": {
+    "issued": 5535,
+    "redeemed": 1684
+   }
+  },
+  {
+   "date": "8 Dec",
+   "checkers": {
+    "issued": 5112,
+    "redeemed": 1494
+   },
+   "pnp": {
+    "issued": 5535,
+    "redeemed": 1758
+   }
   }
  ],
  "summaries": [
+  {
+   "date": "8 Dec",
+   "heading": "Combined redemption rate passes 30%",
+   "points": [
+    "3,252 coupons have been redeemed so far, a 30.5% redemption rate across both retailers.",
+    "Pick n Pay is at 31.8% and Checkers is at 29.2%."
+   ],
+   "since": "Since 3 Dec: 77 more coupons redeemed (3 at Checkers and 74 at Pick n Pay)."
+  },
+  {
+   "date": "3 Dec",
+   "heading": "Both retailers now close to 30%",
+   "points": [
+    "3,175 coupons have been redeemed so far, a 29.8% redemption rate across both retailers.",
+    "Pick n Pay is at 30.4% and Checkers is at 29.2%.",
+    "438 more Pick n Pay coupons have been issued, bringing the total to 5,535.",
+    "10,515 members have joined and 4,191 have completed the survey."
+   ],
+   "since": "Since 20 Nov: 461 more coupons redeemed (195 at Checkers and 266 at Pick n Pay)."
+  },
   {
    "date": "20 Nov",
    "heading": "Redemptions keep climbing at both retailers",
@@ -390,7 +432,35 @@ window.DASHBOARD_DATA = {
   },
   {
    "date": "25 Nov",
-   "count": 33
+   "count": 88
+  },
+  {
+   "date": "26 Nov",
+   "count": 59
+  },
+  {
+   "date": "27 Nov",
+   "count": 39
+  },
+  {
+   "date": "28 Nov",
+   "count": 34
+  },
+  {
+   "date": "29 Nov",
+   "count": 38
+  },
+  {
+   "date": "30 Nov",
+   "count": 37
+  },
+  {
+   "date": "1 Dec",
+   "count": 3
+  },
+  {
+   "date": "2 Dec",
+   "count": 2
   }
  ],
  "survey": [
@@ -399,19 +469,19 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Yes",
-     "count": 2292
+     "count": 2455
     },
     {
      "label": "Great",
-     "count": 1328
+     "count": 1413
     },
     {
      "label": "Good",
-     "count": 276
+     "count": 294
     },
     {
      "label": "Could be better",
-     "count": 28
+     "count": 29
     }
    ],
    "note": "The answer options mix Yes with a rating scale. Yes, Great and Good are all counted as enjoying the taste."
@@ -421,15 +491,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Daily snack",
-     "count": 2259
+     "count": 2415
     },
     {
      "label": "Kids lunchbox essential",
-     "count": 1293
+     "count": 1373
     },
     {
      "label": "Impulse snack",
-     "count": 372
+     "count": 403
     }
    ]
   },
@@ -438,15 +508,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Great value",
-     "count": 2001
+     "count": 2135
     },
     {
      "label": "Fair price",
-     "count": 1559
+     "count": 1661
     },
     {
      "label": "A bit pricey",
-     "count": 364
+     "count": 395
     }
    ]
   },
@@ -455,27 +525,27 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Real, natural ingredients",
-     "count": 1661
+     "count": 1777
     },
     {
      "label": "High in fibre",
-     "count": 791
+     "count": 843
     },
     {
      "label": "Low in fat or sugar",
-     "count": 647
+     "count": 698
     },
     {
      "label": "High in energy",
-     "count": 617
+     "count": 653
     },
     {
      "label": "Not important to me",
-     "count": 146
+     "count": 153
     },
     {
      "label": "Gluten free",
-     "count": 62
+     "count": 67
     }
    ]
   },
@@ -484,15 +554,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Definitely",
-     "count": 3784
+     "count": 4044
     },
     {
      "label": "Maybe",
-     "count": 140
+     "count": 147
     }
    ]
   }
  ],
- "surveyAsOf": "25 November 2026",
- "surveyResponses": 3924
+ "surveyAsOf": "2 December 2026",
+ "surveyResponses": 4191
 };
