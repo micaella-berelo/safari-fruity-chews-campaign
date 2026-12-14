@@ -1,7 +1,7 @@
 // Safari Fruity Chews dashboard data. Update this file with each new report.
 window.DASHBOARD_DATA = {
  "campaign": "Safari Fruity Chews",
- "lastUpdated": "8 December 2026",
+ "lastUpdated": "14 December 2026",
  "history": [
   {
    "date": "2 Oct",
@@ -90,9 +90,29 @@ window.DASHBOARD_DATA = {
     "issued": 5535,
     "redeemed": 1758
    }
+  },
+  {
+   "date": "14 Dec",
+   "checkers": {
+    "issued": 5112,
+    "redeemed": 1527
+   },
+   "pnp": {
+    "issued": 5535,
+    "redeemed": 1811
+   }
   }
  ],
  "summaries": [
+  {
+   "date": "14 Dec",
+   "heading": "Pick n Pay passes a third of coupons redeemed",
+   "points": [
+    "3,338 coupons have been redeemed so far, a 31.4% redemption rate across both retailers.",
+    "Pick n Pay is at 32.7% and Checkers is at 29.9%."
+   ],
+   "since": "Since 8 Dec: 86 more coupons redeemed (33 at Checkers and 53 at Pick n Pay)."
+  },
   {
    "date": "8 Dec",
    "heading": "Combined redemption rate passes 30%",
@@ -461,6 +481,34 @@ window.DASHBOARD_DATA = {
   {
    "date": "2 Dec",
    "count": 2
+  },
+  {
+   "date": "3 Dec",
+   "count": 4
+  },
+  {
+   "date": "4 Dec",
+   "count": 6
+  },
+  {
+   "date": "5 Dec",
+   "count": 2
+  },
+  {
+   "date": "6 Dec",
+   "count": 0
+  },
+  {
+   "date": "7 Dec",
+   "count": 4
+  },
+  {
+   "date": "8 Dec",
+   "count": 3
+  },
+  {
+   "date": "9 Dec",
+   "count": 2
   }
  ],
  "survey": [
@@ -469,19 +517,19 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Yes",
-     "count": 2455
+     "count": 2468
     },
     {
      "label": "Great",
-     "count": 1413
+     "count": 1419
     },
     {
      "label": "Good",
-     "count": 294
+     "count": 295
     },
     {
      "label": "Could be better",
-     "count": 29
+     "count": 30
     }
    ],
    "note": "The answer options mix Yes with a rating scale. Yes, Great and Good are all counted as enjoying the taste."
@@ -491,15 +539,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Daily snack",
-     "count": 2415
+     "count": 2425
     },
     {
      "label": "Kids lunchbox essential",
-     "count": 1373
+     "count": 1383
     },
     {
      "label": "Impulse snack",
-     "count": 403
+     "count": 404
     }
    ]
   },
@@ -508,15 +556,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Great value",
-     "count": 2135
+     "count": 2149
     },
     {
      "label": "Fair price",
-     "count": 1661
+     "count": 1663
     },
     {
      "label": "A bit pricey",
-     "count": 395
+     "count": 400
     }
    ]
   },
@@ -525,23 +573,23 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Real, natural ingredients",
-     "count": 1777
+     "count": 1787
     },
     {
      "label": "High in fibre",
-     "count": 843
+     "count": 850
     },
     {
      "label": "Low in fat or sugar",
-     "count": 698
+     "count": 700
     },
     {
      "label": "High in energy",
-     "count": 653
+     "count": 654
     },
     {
      "label": "Not important to me",
-     "count": 153
+     "count": 154
     },
     {
      "label": "Gluten free",
@@ -554,15 +602,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Definitely",
-     "count": 4044
+     "count": 4061
     },
     {
      "label": "Maybe",
-     "count": 147
+     "count": 151
     }
    ]
   }
  ],
- "surveyAsOf": "2 December 2026",
- "surveyResponses": 4191
+ "surveyAsOf": "9 December 2026",
+ "surveyResponses": 4212
 };
